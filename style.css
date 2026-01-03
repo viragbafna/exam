@@ -1,0 +1,27 @@
+body {
+    background-color: #222; 
+    font-family: 'Roboto', sans-serif;
+}
+
+.input-card {
+    background-color: #333; 
+    border: 1px solid #444;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3); 
+    border-radius: 8px;
+}
+
+
+
+.table {
+    font-size: 17px;
+}
+
+.table-dark {
+    --bs-table-bg: #333;
+    --bs-table-striped-bg: #3a3a3a;
+}
+
+
+.btn-primary {
+    padding: 8px 20px;
+}
